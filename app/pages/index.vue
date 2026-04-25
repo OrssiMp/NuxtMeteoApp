@@ -31,7 +31,7 @@ const search = () => {
             <h1 class="text-5xl font-bold text-gray-800">Météo App</h1>
             <p class="text-xl text-gray-600">Consultez la météo de n'importe quelle ville</p>
           </div>
-          <SearchBar v-model="city" variant="lg" @input="search" />
+          <SearchBar v-model="city" variant="lg" @change="search" />
         </div>
 
         <!-- Section d'état -->
